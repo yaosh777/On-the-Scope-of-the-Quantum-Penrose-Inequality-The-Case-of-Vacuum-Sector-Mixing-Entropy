@@ -1,6 +1,6 @@
 # On the Scope of the Quantum Penrose Inequality: The Case of Vacuum Sector Mixing Entropy
 
-**Version 3** · [Zenodo](https://zenodo.org/records/25423370) · [DOI 10.5281/zenodo.25423370](https://doi.org/10.5281/zenodo.25423370)
+**Version 4** · [Zenodo](https://zenodo.org/records/25562452) · [DOI 10.5281/zenodo.25562452](https://doi.org/10.5281/zenodo.25562452)
 
 Manuscript of On the Scope of the Quantum Penrose Inequality: The Case of Vacuum Sector Mixing Entropy. This archive contains the manuscript and supplementary proof in PDF format, their LaTeX sources, the shared BibTeX bibliography, the Lean formalization, and a checklist for verifying and reproducing the formal proof.
 

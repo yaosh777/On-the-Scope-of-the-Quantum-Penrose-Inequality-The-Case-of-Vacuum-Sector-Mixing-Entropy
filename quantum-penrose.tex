@@ -19,7 +19,7 @@
 \hypersetup{pdfauthor={Shaohui Yao},pdftitle={On the Scope of the Quantum Penrose Inequality: The Case of Vacuum Sector Mixing Entropy}}
 \title{On the Scope of the Quantum Penrose Inequality:\\The Case of Vacuum Sector Mixing Entropy}
 \author{Shaohui Yao}
-\date{December 18, 2026}
+\date{December 23, 2026}
 \newcommand{\affiliation}{College of Physics, Nanjing University of Aeronautics and Astronautics, Nanjing, China}
 \newcommand{\email}{\href{mailto:yaosh77@qq.com}{\texttt{yaosh77@qq.com}}}
 \makeatletter
@@ -58,7 +58,7 @@
 \setlength{\abovedisplayshortskip}{6pt}
 \setlength{\belowdisplayshortskip}{7pt}
 \begin{abstract}
-The classical Penrose inequality offers a way to test the weak cosmic censorship conjecture. We ask whether its quantum counterpart applies to an equal mixture of two asymptotic vacuum sectors in Schwarzschild spacetime. If the reduced state on the light sheet retains the sector label, mixing adds $\log 2$ to the generalized entropy at fixed ADM mass and horizon area. The same horizon cut saturates the bound in either sector and violates it in the mixture.
+The classical Penrose inequality offers a way to test the weak cosmic censorship conjecture. We ask whether its quantum counterpart applies to an equal mixture of two asymptotic vacuum sectors in Schwarzschild spacetime. If the reduced state on the light sheet retains the sector label, mixing adds $\log 2$ to the generalized entropy at fixed ADM mass and horizon area. On the same horizon cut, each sector saturates the bound and the two-sector mixture violates it.
 \end{abstract}
 \setlength{\baselineskip}{12pt}
 \titlespacing*{\section}{0pt}{4pt plus 1pt minus 1pt}{2pt}
@@ -77,7 +77,7 @@ Let $\mu$ be a quantum marginally trapped horizon cut homologous to the chosen e
   \label{eq:violation}
 \end{equation}
 \endgroup
-Fixing a single sector restores equality. The violation requires both an admissible mixture and a light-sheet algebra that distinguishes the two sectors (see the Appendix).
+Fixing a single sector restores equality. Whether the original conjecture applies here thus depends on whether distinct asymptotic vacuum sectors may be mixed (see the Appendix).
 
 With \(\hbar\) restored, vacuum sector mixing adds \(\hbar\ln 2/(4\pi G)\) to the square of the lower bound on the mass. As \(\hbar\to0\), the mixing entropy remains \(\ln 2\), but its contribution vanishes. This recovers the classical Penrose inequality \(M_{\mathrm{ADM}}\geq\sqrt{A/(16\pi G^2)}\), with equality holding exactly in this example, consistent with the classical limit in Sec.~VIII, Eqs.~(8.1)--(8.2) of Ref.~\cite{qib}.
 
@@ -121,7 +121,12 @@ This proof (including the natural-language version and the version formalized in
 {\centering\fontsize{18}{22}\selectfont\bfseries
 Appendix: Can a mixture of states from different\\asymptotic vacuum sectors be a counterexample\\to the quantum Penrose inequality?\par}
 \vspace{6pt}
-The quantum Penrose inequality (QPI) uses a light sheet $L$ to exclude entropy carried by distant, low-energy matter \hyperlink{cite.app-ref-1}{[1]}. Here the same bit is readable on $L$ and at infinity, yet carries no energy. \textbf{Whether the bit survives the partial trace depends on the allowed states and the observables assigned to $L$.}
+\begingroup
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{2pt plus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 1pt minus 1pt}
+The quantum Penrose inequality (QPI) uses a black hole's light sheet \(L\) to exclude the large entropy distant matter can carry at very low energy \hyperlink{cite.app-ref-1}{[1]}. Here the vacuum sector label is readable at infinity and on \(L\), yet mixing sectors adds no ADM mass. Counting entropy only on \(L\) thus cannot exclude this mixing entropy. \textbf{\boldmath Retaining this bit (whether the field \(\phi\) is \(0\) or \(1\)) and its mixing entropy depends on which states are allowed and whether any observable on \(L\) distinguishes the two vacuum sectors.} We set \(\hbar=1\) below.
 
 \pdfbookmark[2]{1. Can the two vacua be mixed within a single theory?}{app-question-1}
 \section*{1. Can the two vacua be mixed within a single theory?}
@@ -129,8 +134,62 @@ Take a locally constant field $\phi:\mathcal M\to\{0,1\}$. Connectedness require
 
 \textbf{This constructs the mixture within this theory.} Fixing the asymptotic value would leave only one configuration. Section II A of \hyperlink{cite.app-ref-2}{[2]} requires a single asymptotic end for the outer wedge but imposes no corresponding condition on the vacuum (e.g., fixing a single vacuum sector).
 
-\pdfbookmark[2]{2. Why does tracing out the complement leave ln 2?}{app-question-2}
-\section*{2. Why does tracing out the complement leave $\ln 2$?}
+\textbf{Degenerate vacua and zero modes.} At the start of Sec.~VI of his 2004 preprint \hyperlink{cite.app-ref-3}{[3]}, Bekenstein considers a scalar field in a double well. If both minima have zero potential, the two constant configurations are classical vacua of zero energy. Their equal mixture has $S=\ln 2$. The field fills space, however, so the radius $r_{\rm sys}$ enclosing the system is infinite. At $E=0$ the right side of the universal entropy bound $S\le 2\pi E r_{\rm sys}/\hbar$ is then indeterminate (with the speed of light set to unity). This objection does not carry over directly to the QPI. The area here is that of the finite horizon cut $\mu$, independent of the radius needed to enclose the field.
+
+In Sec.~VI D, Bekenstein considers William Unruh's zero-mode counterexample \hyperlink{cite.app-ref-4}{[4]}. A massless real scalar in a box with Neumann boundary conditions has a mode $\phi=q+pt$. Varying $q$ at fixed $p$ costs no energy. Bekenstein argues that different values of $q$ identify different physical systems and cannot be counted as distinct occupation states of one system \hyperlink{cite.app-ref-3}{[3]}. Although the models and bounds differ, these examples set a precedent for testing gravitational entropy bounds with vacuum degeneracy and zero modes. Here the analogous question is whether to fix the asymptotic label as boundary data or retain it as an observable in the theory.
+
+\pdfbookmark[2]{2. Does cluster decomposition require a single vacuum?}{app-question-2}
+\section*{2. Does cluster decomposition require a single vacuum?}
+There is a physical reason to select one vacuum. In their discussion of spontaneous symmetry breaking, Casini, Huerta, Mag\'an and Pontello point out that a mixture of different vacua on their field algebra $\mathcal F$ fails to cluster, so they choose one vacuum \hyperlink{cite.app-ref-5}{[5]}. Our model illustrates why. At any two points $x,y$ on a spatial slice, $\phi(x)=\phi(y)\in\{0,1\}$. In the equal mixture,
+\[
+ \langle\phi(x)\phi(y)\rangle=\tfrac12,\qquad
+ \langle\phi(x)\rangle\langle\phi(y)\rangle=\tfrac14 .
+\]
+Writing $|x-y|$ for spatial distance along the slice, we obtain
+\[
+ \lim_{|x-y|\to\infty}
+ \bigl[\langle\phi(x)\phi(y)\rangle-
+ \langle\phi(x)\rangle\langle\phi(y)\rangle\bigr]=\tfrac14 .
+\]
+The correlation persists at all distances. In either fixed sector the connected correlator vanishes identically.
+
+\textbf{Which states must cluster?} In the Wightman framework on Minkowski spacetime the usual condition concerns vacuum correlations. For smeared local operators $A(x),B(y)$ translated apart at equal times, it reads \hyperlink{cite.app-ref-6}{[6]}
+\[
+ \lim_{|\mathbf x-\mathbf y|\to\infty}
+ \bigl[\langle\Omega|A(x)B(y)|\Omega\rangle
+ -\langle\Omega|A(x)|\Omega\rangle
+  \langle\Omega|B(y)|\Omega\rangle\bigr]=0 .
+\]
+Here $\ket{\Omega}$ is the vacuum. Strocchi also discusses the use of clustering to identify pure phases in Chapter~6 of \emph{Symmetry Breaking} \hyperlink{cite.app-ref-7}{[7]}. Note, however, that requiring the chosen vacuum to cluster and requiring all admissible statistical mixtures to cluster are two distinct requirements. The same situation arises in perfectly ordinary physical models. A particularly direct example is the two-dimensional ferromagnetic Ising model.
+
+\endgroup
+\clearpage
+\begingroup
+\setlength{\abovedisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{2pt plus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 1pt minus 1pt}
+\textbf{The two-dimensional Ising ferromagnet.} Consider the nearest-neighbor model on the infinite square lattice at zero field. Below the critical temperature ($0<T<T_c$), there are two pure phases $\omega_+$ and $\omega_-$ with opposite spontaneous magnetizations \hyperlink{cite.app-ref-9}{[9]}. For $m>0$,
+\[
+ \langle\sigma_i\rangle_+=m,\qquad
+ \langle\sigma_i\rangle_-=-m .
+\]
+Each pure phase satisfies cluster decomposition. The connected spin correlation vanishes at large separation \hyperlink{cite.app-ref-8}{[8]}:
+\[
+ \lim_{|i-j|\to\infty}
+ \bigl(\langle\sigma_i\sigma_j\rangle_\pm-
+ \langle\sigma_i\rangle_\pm\langle\sigma_j\rangle_\pm\bigr)=0 .
+\]
+In the equal mixture the magnetizations cancel, but the connected correlation tends to $m^2>0$:
+\[
+ \omega=\tfrac12\omega_++\tfrac12\omega_-,\qquad
+ \langle\sigma_i\rangle_\omega=0,\qquad
+ \lim_{|i-j|\to\infty}\langle\sigma_i\sigma_j\rangle_\omega=m^2>0 .
+\]
+This mixture fails to cluster but is still a physically realizable Gibbs equilibrium state. With free or periodic boundaries, every thermodynamic limit point is a spin-flip symmetric Gibbs state \hyperlink{cite.app-ref-8}{[8]}. By the Aizenman--Higuchi theorem \hyperlink{cite.app-ref-9}{[9]}, it is a mixture of the two pure phases. Symmetry forces equal weights, so both limits give $\omega$.
+
+\pdfbookmark[2]{3. Why does tracing out the complement leave ln 2?}{app-question-3}
+\section*{3. Why does tracing out the complement leave $\ln 2$?}
 Choose a smooth unit-integral density $f$ supported in any nonempty open patch $Y\subset L$. In the full field algebra,
 \[
  P_1^Y(\phi)=\int_Y\phi\, f=\phi_\infty\in\{0,1\},\qquad P_0^Y=1-P_1^Y .
@@ -143,7 +202,7 @@ More generally, any reduction preserving these readings gives sector states $\si
  \Tr(P_i^Y\sigma_j)=\delta_{ij} .
 \]
 
-Positivity places the support of $\sigma_j$ in the range of $P_j^Y$. The supports are orthogonal, so the two diagonal blocks give \hyperlink{cite.app-ref-3}{[3]}
+Positivity places the support of $\sigma_j$ in the range of $P_j^Y$. The supports are orthogonal, so the two diagonal blocks give \hyperlink{cite.app-ref-10}{[10]}
 \[
  S\!\left(\tfrac{\sigma_0+\sigma_1}{2}\right)
  -\tfrac12 S(\sigma_0)-\tfrac12 S(\sigma_1)=\ln 2 .
@@ -153,13 +212,38 @@ Here each sector is one-dimensional, hence $S(\sigma_0)=S(\sigma_1)=0$. \textbf{
 
 \textbf{When would it vanish?} If the algebra is generated only by $\partial_V\phi$, the two restrictions coincide because $\partial_V\phi=0$. Alternatively, retaining the label but conditioning on the asymptotic record gives $H(\phi_L\mid\phi_\infty)=0$. The first choice changes the observables. The second changes the entropy. Equations (4.2)--(4.3) of \hyperlink{cite.app-ref-2}{[2]} do not specify whether the reduced state on the light sheet should retain a vacuum label that can be read both on the sheet and in its complement.
 
-\pdfbookmark[2]{3. Does the conjecture require a global Cauchy surface containing all of L?}{app-question-3}
-\section*{3. Does the conjecture require a global Cauchy surface containing all of $L$?}
+\pdfbookmark[2]{4. Can quantum corrections of the same order remove the violation?}{app-question-4}
+\section*{4. Can quantum corrections of the same order remove the violation?}
+\textbf{The original estimate.} Just after Eq.~(4.11) in Sec.~IV C, Bousso et al.\ note that Casimir energy in the near-horizon potential well contributes to the mass but not to the light-sheet entropy. Restoring $\hbar$, the energy scale is $O(\hbar/R)$ per degree of freedom. For $c_{\rm m}$ fields ($c$ in \hyperlink{cite.app-ref-2}{[2]}), linearizing at $R=2GM_{\rm ADM}$ gives
+\[
+ |\delta S_{\rm Cas}|=\frac{4\pi R}{\hbar}\,|\delta M_{\rm Cas}|=O(c_{\rm m}),\qquad
+ \Delta S\equiv\Gen[L]-\frac{4\pi G M_{\rm ADM}^2}{\hbar}=\ln 2 .
+\]
+At fixed geometry and field content, the area term scales as $\hbar^{-1}$, but both terms above are of order $\hbar^0$. Large $R$ alone cannot justify neglecting this correction. The $O(c_{\rm m})$ estimate in \hyperlink{cite.app-ref-2}{[2]} nevertheless allows the correction to vanish for particular fields.
+
+\textbf{The matter contribution in this model.} The topological field has two constant configurations and no propagating modes. Its cylinder kernel is $K=I_2$ (Supplementary Proof S2). For any metric family $g_s$ and $\rho_p=\operatorname{diag}(p,1-p)$,
+\[
+ W_p[g_s]=-\ln\operatorname{Re}\Tr(\rho_p K)=0,\qquad
+ \frac{dW_p[g_s]}{ds}=0 \qquad (0\le p\le1).
+\]
+
+\endgroup
+\clearpage
+Taking $W_p$ as the full matter effective action with no boundary term gives zero stress tensor for all $p$. Thus $\delta M_{\rm Cas}=0$ and $\delta S_{\rm Cas}=0$. Equal mixing adds $\ln 2$ to the light-sheet entropy at fixed mass and area. Thus even after accounting for the matter Casimir correction discussed by Bousso et al., the mixture violates Eq.~(4.11) by $\Delta S-\delta S_{\rm Cas}=\ln 2>0$.
+
+\textbf{Other corrections of the same order.} At fixed mass, write
+\[
+ \Gen[L]\le \frac{4\pi G M_{\rm ADM}^2}{\hbar}+\delta S ,
+ \qquad \Delta S-\delta S=\ln 2-\delta S .
+\]
+The violation disappears if and only if $\delta S\ge\ln 2$. A common shift must vanish if a fixed sector still saturates the bound. Without saturation a positive shift is possible. Metric variation cannot fix additive entropy constants.
+
+\pdfbookmark[2]{5. Does the conjecture require a global Cauchy surface containing all of L?}{app-question-5}
+\section*{5. Does the conjecture require a global Cauchy surface containing all of $L$?}
 \textbf{Statement of the conjecture.} Both \hyperlink{cite.app-ref-1}{[1, Eq.~(8)]} and \hyperlink{cite.app-ref-2}{[2, Eqs.~(4.10)--(4.11)]} evaluate generalized entropy on the future-outgoing light sheet $L$. Section IV C of \hyperlink{cite.app-ref-2}{[2]} requires a \textbf{Cauchy surface of the outer wedge} for comparing exterior generalized entropies at $\mu$ and its enclosures. \textbf{Neither formulation explicitly requires that a global Cauchy surface contain all of $L$.}
 
-This requirement would make the original QPI vacuous in the asymptotically flat outer-wedge setting considered here. In a globally hyperbolic spacetime, let a compact cut $\mu$ of a spacelike Cauchy surface bound a connected exterior reaching spatial infinity. Take its domain of dependence as the outer wedge. The full outgoing sheet $L$ is noncompact \hyperlink{cite.app-ref-4}{[4]}, yet as a closed subset of $J^+(\mu)$ it meets each global Cauchy surface in a compact set \hyperlink{cite.app-ref-5}{[5]}.
+This requirement would make the original QPI vacuous in the asymptotically flat outer-wedge setting considered here. In a globally hyperbolic spacetime, let a compact cut $\mu$ of a spacelike Cauchy surface bound a connected exterior reaching spatial infinity. Take its domain of dependence as the outer wedge. The full outgoing sheet $L$ is noncompact \hyperlink{cite.app-ref-11}{[11]}, yet as a closed subset of $J^+(\mu)$ it meets each global Cauchy surface in a compact set \hyperlink{cite.app-ref-12}{[12]}.
 
-\newpage
 \textbf{Calculation in an example.} In the Unruh-state example \hyperlink{cite.app-ref-2}{[2, Sec.~V A, just after Eq.~(5.2)]}, the authors explain that, strictly speaking, one should compute $\Gen[L]$ from the state on a global Cauchy surface $\Sigma$ containing $L$ by tracing over $\Sigma\setminus L$ and adding gravitational counterterms.
 
 \textbf{Cutoff before the singularity.} The authors likewise explain in \hyperlink{cite.app-ref-2}{[2, Sec.~IV C, after Eq.~(4.10)]} that, strictly speaking, one should terminate $L$ just before the singularity to stay in the semiclassical regime. The cut adds a second area term that can be made subleading in their example \hyperlink{cite.app-ref-2}{[2, Sec.~V A, after Eq.~(5.6)]}. \textbf{Neither formulation lists this cutoff as a separate condition for the QPI to apply.}
@@ -179,23 +263,51 @@ For comparison, set $c=\hbar=1$ and $M=M_{\rm ADM}$. Substituting $\Gen[L_B]$ in
 \]
 The equal mixture violates Eq.~(4.11) on the full light sheet $L$. If we replace $L$ with $L_B$, the second boundary alone raises the formal gap from $\ln 2$ to $4\pi GM^2+\ln 2$. Even with a single vacuum and zero mixing entropy, the modified inequality requires $M\ge\sqrt{2}\,M$, impossible for $M>0$. On the full sheet the gap of $\ln 2$ comes entirely from mixing.
 
-\pdfbookmark[2]{4. Conclusion}{app-question-4}
-\section*{4. Conclusion}
+\clearpage
+\pdfbookmark[2]{6. Does excluding mixing entropy make sector information unphysical?}{app-question-6}
+\section*{6. Does excluding mixing entropy make sector information unphysical?}
+Suppose the use of generalized entropy in the QPI has a physical basis. If the QPI excludes the entropy of mixing across sectors, is that entropy unphysical? Consider two perspectives. \textbf{Forward perspective.} If this mixing entropy counts toward generalized entropy, the QPI has a counterexample. \textbf{Reverse perspective.} If the QPI is a universal physical law, it restricts which information can contribute to generalized entropy.
+
+In this model each fixed sector saturates the entropy bound $4\pi G M_{\rm ADM}^2$ in Eq.~(4.11) of \hyperlink{cite.app-ref-2}{[2]}. Mixing finitely many constant labels distinguishable on the light sheet leaves mass and area unchanged (Supplementary Proof S6). Counting any positive mixing entropy $H(p)=-\sum_i p_i\ln p_i$ therefore exceeds the bound.
+
+Conversely, if we admit these mixtures and keep the Einstein area term and our mass relation, Eq.~(4.11) requires the nonnegative sector entropy $S_{\rm sec}$ counted by the bound to satisfy
+\[
+ 0\le S_{\rm sec}\le 4\pi G M_{\rm ADM}^2-\frac{A(\mu)}{4G}=0 .
+\]
+The bound then excludes any positive mixing entropy. This inference no longer applies if we fix the asymptotic sector or allow the mass relation to change as in Sec.~4.
+
+\textbf{Is the bit physical?} In the algebra of Sec.~3 one can read the label by measuring $P_1^Y$. Write $X$ and $Z$ for the readings on the light sheet and at infinity. In the equal mixture $X=Z$, so
+\[
+ H(X)=\ln 2,\qquad H(X\mid Z)=0,\qquad
+ I(X:Z)=H(X)-H(X\mid Z)=\ln 2 .
+\]
+Once the asymptotic reading is known, the light sheet supplies no further information about the label. The correlation between the readings remains testable. \textbf{\boldmath The mixing entropy quantifies the statistical uncertainty about the sector label before measurement. Its meaning in statistical physics is clear. In this model, local field values on the light sheet distinguish the vacuum sectors. The field value \(\phi(x)\in\{0,1\}\) defines a bounded self-adjoint projection that remains well defined in the light-sheet limit, with no ultraviolet divergence. This gives a physical reason to include the field in the local algebra of observables. Since the field is constant throughout the connected spacetime, measuring it in any nonempty region \(Y\) of the light sheet identifies the vacuum sector. The resulting algebra is \(\mathcal A(Y)=\mathbb C\oplus\mathbb C\). Since \(\partial_\mu\phi=0\), the algebra generated by field derivatives alone reduces to \(\mathbb C I\). It cannot distinguish the sectors and thus discards information accessible to local measurements in the original matter theory. For the model's algebra of observables, the von Neumann entropy of the quantum field necessarily includes the mixing entropy. (Section~3 of this appendix and Sec.~S2 of the Supplementary Proof rigorously establish that, for this algebra of observables, \mbox{\(S_{\mathrm{out}}=H(p)+\sum_i p_iS(\rho_{\mathrm{out},i})\)}. Thus, using the von Neumann entropy necessarily includes the mixing entropy.) Does the von Neumann entropy, however, fully and accurately capture the physical information that should count toward the generalized entropy of a gravitational system? Should every physically meaningful entropy contribute to the generalized entropy of a gravitational system? If not, what physical principles should determine which entropies count? Even if the definition of generalized entropy is well founded, does it follow that we should use it to formulate the quantum Penrose inequality? These questions remain open for further study.}
+
+\pdfbookmark[2]{7. Conclusion}{app-question-7}
+\section*{7. Conclusion}
 S3--S5 give $R=2GM$, $A(\mu)=4\pi R^2$, $\Theta_+=0$, $\Theta_-=-2/R$ and $A(\nu)\ge A(\mu)$ for every enclosure $\nu$. Both exterior slices carry the same label entropy. With the Einstein area term, the minimality test in \hyperlink{cite.app-ref-2}{[2, Sec.~IV C]} and the gap in Eq.~(4.11) are
 \[
  \Gen[\Sigma(\nu)]-\Gen[\Sigma(\mu)]=\frac{A(\nu)-A(\mu)}{4G}\ge0,\qquad
  \Gen[L]-4\pi GM_{\rm ADM}^2=\ln 2 .
 \]
 
-\textbf{In this matter model, computing the light-sheet entropy as above yields a strict violation of Eq.~(4.11).} Because the original conjecture is not precisely defined, whether this violation meets its physical requirements remains open to interpretation.
+\textbf{In this matter model, computing the light-sheet entropy as above yields a strict violation of Eq.~(4.11).} For the algebra of observables of this model, in which local field values on the light sheet distinguish the vacuum sectors, the scope of the counterexample depends on whether mixtures of distinct asymptotic vacuum sectors are allowed.
 
+\clearpage
 \pdfbookmark[2]{\refname}{app-references}
-\begin{thebibliography}{5}
-\bibitem{app-ref-1} R. Bousso, A. Shahbazi-Moghaddam and M. Toma\v{s}evi\'c, Phys. Rev. Lett. \textbf{123}, 241301 (2019), Eq.~(8).
-\bibitem{app-ref-2} R. Bousso, A. Shahbazi-Moghaddam and M. Toma\v{s}evi\'c, Phys. Rev. D \textbf{100}, 126010 (2019), Secs.~II A, IV A, IV C and V A.
-\bibitem{app-ref-3} H. Casini, M. Huerta and J. A. Rosabal, Phys. Rev. D \textbf{89}, 085012 (2014), Eq.~(27).
-\bibitem{app-ref-4} M. Eichmair, G. J. Galloway and D. Pollack, J. Differential Geom. \textbf{95}, 389 (2013), proof of Theorem~3.2.
-\bibitem{app-ref-5} K. Sanders, Class. Quantum Grav. \textbf{30}, 115014 (2013), Theorem~2.2.
+\begin{thebibliography}{12}
+\bibitem{app-ref-1} \href{https://doi.org/10.1103/PhysRevLett.123.241301}{R. Bousso, A. Shahbazi-Moghaddam and M. Toma\v{s}evi\'c, Phys. Rev. Lett. \textbf{123}, 241301 (2019)}, Eq.~(8) and the preceding text.
+\bibitem{app-ref-2} \href{https://doi.org/10.1103/PhysRevD.100.126010}{R. Bousso, A. Shahbazi-Moghaddam and M. Toma\v{s}evi\'c, Phys. Rev. D \textbf{100}, 126010 (2019)}, Secs.~II A, IV A, IV C and V A, especially the discussion after Eq.~(4.11).
+\bibitem{app-ref-3} \href{https://doi.org/10.1007/s10701-005-7350-7}{J. D. Bekenstein, Found. Phys. \textbf{35}, 1805 (2005)}, \href{https://arxiv.org/abs/quant-ph/0404042}{arXiv:quant-ph/0404042} (2004), opening of Sec.~VI and Sec.~VI D.
+\bibitem{app-ref-4} \href{https://doi.org/10.1103/PhysRevD.42.3596}{W. G. Unruh, Phys. Rev. D \textbf{42}, 3596 (1990)}.
+\bibitem{app-ref-5} \href{https://doi.org/10.1007/JHEP02(2020)014}{H. Casini, M. Huerta, J. M. Mag\'an and D. Pontello, J. High Energy Phys. \textbf{02} (2020) 014}, Sec.~3.8, footnote~27.
+\bibitem{app-ref-6} \href{https://exqm.de/wp-content/uploads/2018/03/Keyl_Course_QFT1and2.pdf}{M. Keyl, \emph{Mathematical Aspects of Quantum Field Theory}, LMU Munich (2018)}, Prop.~1.42(d) and Remark~1.43.
+\bibitem{app-ref-7} \href{https://doi.org/10.1007/10981788_18}{F. Strocchi, \emph{Symmetry Breaking}, Lecture Notes in Physics \textbf{643} (Springer, 2005)}, Chap.~6, pp.~99--103.
+\bibitem{app-ref-8} \href{https://doi.org/10.1017/9781316882603.007}{S. Friedli and Y. Velenik, \emph{Statistical Mechanics of Lattice Systems} (Cambridge University Press, 2017)}, Chap.~6, \href{https://www.unige.ch/~velenik/smbook/Infinite-Volume_Measures.pdf}{online text}, discussion before Ex.~6.14 and Thm.~6.58(4).
+\bibitem{app-ref-9} \href{https://doi.org/10.1007/s00440-011-0339-6}{L. Coquille and Y. Velenik, Probab. Theory Relat. Fields \textbf{153}, 25 (2012)}, Corollary~1.1.
+\bibitem{app-ref-10} \href{https://doi.org/10.1103/PhysRevD.89.085012}{H. Casini, M. Huerta and J. A. Rosabal, Phys. Rev. D \textbf{89}, 085012 (2014)}, Eq.~(27).
+\bibitem{app-ref-11} \href{https://doi.org/10.4310/jdg/1381931733}{M. Eichmair, G. J. Galloway and D. Pollack, J. Differential Geom. \textbf{95}, 389 (2013)}, proof of Theorem~3.2.
+\bibitem{app-ref-12} \href{https://doi.org/10.1088/0264-9381/30/11/115014}{K. Sanders, Class. Quantum Grav. \textbf{30}, 115014 (2013)}, Theorem~2.2.
 \end{thebibliography}
 \endgroup
 \end{document}
